@@ -22,7 +22,7 @@ jobs:
       - name: Prepare site files
         run: |
           mkdir -p _site
-          cp -R ./* _site/
+          cp -R ./* _site/ || true
           rm -rf _site/_site
           ls -la _site
       - name: Build And Deploy
