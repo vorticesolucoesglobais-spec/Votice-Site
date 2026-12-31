@@ -36,4 +36,5 @@ jobs:
           api_location: ""
           output_location: ""
           skip_app_build: true
+          production_branch: main
 
